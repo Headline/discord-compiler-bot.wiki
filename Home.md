@@ -52,3 +52,19 @@ int main ()
 }
 ```
 ``````
+
+### compiler options
+![](http://i.michaelwflaherty.com/g/NKfnk.gif)
+Since the initial release, we've added support for adding further compiler options that way you can enable different features, warnings, or whatever you'd like! Here's our example message and how to format it to get warnings.
+
+``````
+;compile c++ -std=c++17 -Wall -Wextra -O2
+```cpp
+#include <iostream>
+
+int main() {
+    register int a = 4;
+    printf("test\n");
+}
+```
+``````
