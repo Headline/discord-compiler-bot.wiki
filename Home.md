@@ -53,8 +53,9 @@ int main ()
 ```
 ``````
 
-### compiler options
+### Adding Compiler Options
 ![](http://i.michaelwflaherty.com/g/NKfnk.gif)
+
 Since the initial release, we've added support for adding further compiler options that way you can enable different features, warnings, or whatever you'd like! Here's our example message and how to format it to get warnings.
 
 ``````
@@ -66,5 +67,25 @@ int main() {
     register int a = 4;
     printf("test\n");
 }
+```
+``````
+
+### Giving programs input
+We've also since added the ability to pipe in your own input into your programs. This can be done two ways
+
+``````
+;compile c++ | input goes here
+```
+<code>
+```
+``````
+or
+``````
+;compile c++
+```
+input goes here
+```
+```
+<code>
 ```
 ``````
