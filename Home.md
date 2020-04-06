@@ -4,7 +4,7 @@ Welcome to the intro to the discord compiler bot! We designed this bot so it's u
 Let's get started.
 
 ## Commands
-There are a few commands that this bot has, if you ever forget them feel free to type !help. 
+There are a few commands that this bot has, if you ever forget them feel free to type ;help. 
 
 
 ![](http://i.michaelwflaherty.com/u/56xmksSewB.png)
@@ -18,16 +18,16 @@ The first command is this one. It shows you all the languages that this bot curr
 ### ;compilers
 ![](http://i.michaelwflaherty.com/u/26vFM3gunl.png)
 
-For languages requiring compilation, you can specify exactly which compiler you'd like to use. This can be useful for comparing errors, warning messages, or other non-standard features. If you want to use a specific compiler, remember which one you want to use from that list and keep that in mind for the next command, !compile.
+For languages requiring compilation, you can specify exactly which compiler you'd like to use. This can be useful for comparing errors, warning messages, or other non-standard features. If you want to use a specific compiler, remember which one you want to use from that list and keep that in mind for the next command, ;compile.
 
 ### ;compile
 ![](http://i.michaelwflaherty.com/u/x5gqU7hGyF.png)
 
 This command is perhaps the most complicated, but once you get the hang of it prototyping is very simple. There are three parts to this command.
-1) !compile
+1) ;compile
     - This is the first part of the command, and indicates that we'll be compiling code!
 2) the language or compiler
-    - The second argument of the `!compile` command is the language which you'd like to use, or the specific compiler you'd like to use for that language. If you just specify the language, it grabs the first compiler in the `!compilers` list.
+    - The second argument of the `;compile` command is the language which you'd like to use, or the specific compiler you'd like to use for that language. If you just specify the language, it grabs the first compiler in the `;compilers` list.
 3) the code
     - The last part of this command is the code you'd like to execute. This is posted in code-block form for the bot to read, and for everyone to see. 
 
