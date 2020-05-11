@@ -111,11 +111,13 @@ int sum(int a, int b) {
 ``````
 
 ### ;asm compilers 
-If you’d like to try a different compiler you can use this command to view the compilers available for a given language, here’s what that should like like
+If you’d like to try a different compiler you can use this command to view the compilers available for this feature, here’s what that should like like
 
 ```
 ;asm compilers c++
 ```
+
+Then, the bot will give you a menu with all of the available compilers for the supplied language
 
 ## Questions?
 If you have any questions join the [support server](https://discord.gg/895cHgm) and ask there!
