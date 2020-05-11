@@ -1,4 +1,4 @@
-# Introduction
+# Tutorial
 Welcome to the intro to the discord compiler bot! We designed this bot so it's usage is simple, but without sacrificing utility. If you have any questions, or something appears to be unclear, please feel free to create a ticket under the issues section and we'll help you out.
 
 Let's get started.
