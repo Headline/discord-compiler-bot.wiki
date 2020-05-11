@@ -97,5 +97,25 @@ input goes here
 ```
 ``````
 
+### ;asm
+You can compile and view the output assembly if you’d like. This command is similar to the others, following the same exact syntax for the compile command, an example request would like like this
+``````
+;asm c++
+
+```
+int sum(int a, int b) {
+    return a+b;
+}
+
+```
+``````
+
+### ;asm compilers 
+If you’d like to try a different compiler you can use this command to view the compilers available for a given language, here’s what that should like like
+
+```
+;asm compilers c++
+```
+
 ## Questions?
 If you have any questions join the [support server](https://discord.gg/895cHgm) and ask there!
