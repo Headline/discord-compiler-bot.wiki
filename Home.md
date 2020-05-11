@@ -6,8 +6,7 @@ Let's get started.
 ## Commands
 There are a few commands that this bot has, if you ever forget them feel free to type ;help. 
 
-
-![](http://i.michaelwflaherty.com/u/56xmksSewB.png)
+![](http://i.michaelwflaherty.com/u/nSwcudVYRl.png)
 
 ## ;languages
 
