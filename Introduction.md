@@ -6,21 +6,15 @@ Let's get started.
 ## Commands
 There are a few commands that this bot has, if you ever forget them feel free to type ;help. 
 
-![](http://i.michaelwflaherty.com/u/nSwcudVYRl.png)
-
 ## ;languages
-
-![](http://i.michaelwflaherty.com/u/dw8cQJXAeG.png)
 
 The first command is this one. It shows you all the languages that this bot currently supports. The reactions underneath the post are how you navigate the menu. Clicking right moves you a page, clicking left moves you back. You can see your page number in the bottom corner.
 
-### ;compilers
-![](http://i.michaelwflaherty.com/u/26vFM3gunl.png)
+## ;compilers
 
 For languages requiring compilation, you can specify exactly which compiler you'd like to use. This can be useful for comparing errors, warning messages, or other non-standard features. If you want to use a specific compiler, remember which one you want to use from that list and keep that in mind for the next command, ;compile.
 
-### ;compile
-![](http://i.michaelwflaherty.com/u/x5gqU7hGyF.png)
+## ;compile
 
 This command is perhaps the most complicated, but once you get the hang of it prototyping is very simple. There are three parts to this command.
 1) ;compile
@@ -56,8 +50,7 @@ int main ()
 ```
 ``````
 
-## Add Compiler Flags
-![](http://i.michaelwflaherty.com/u/PqSl4DvT7c.png)
+#### Add Compiler Flags
 
 You can also add compilation flags to enable different features, warnings, or whatever you'd need. Here's our example message and how to format it to get warnings.
 
@@ -73,9 +66,7 @@ int main() {
 ```
 ``````
 
-## Using stdin
-
-![](http://i.michaelwflaherty.com/u/Wqvw0h2SCf.png)
+#### Using stdin
 
 You have the ability to pipe in your own input into your programs. This can be done two ways
 
@@ -96,7 +87,14 @@ input goes here
 ```
 ``````
 
-### ;asm
+## Large code compilations
+
+If your code you want to compile is too big for discord, you can use web links and the bot will fetch the code from there. If you're using github, pastebin, etc. make sure that you give the bot the **raw text** link, or else it will try to compile the page's HTML
+```
+;compile c++ < http://some.site/raw/paste_stuff
+```
+
+## ;asm
 You can compile and view the output assembly if you’d like. This command is similar to the others, following the same exact syntax for the compile command, an example request would like like this
 ``````
 ;asm c++
@@ -109,7 +107,7 @@ int sum(int a, int b) {
 ```
 ``````
 
-### ;asm compilers 
+## ;asm compilers 
 If you’d like to try a different compiler you can use this command to view the compilers available for this feature, here’s what that should like like
 
 ```
