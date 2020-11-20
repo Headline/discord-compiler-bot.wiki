@@ -117,4 +117,4 @@ If you’d like to try a different compiler you can use this command to view the
 Then, the bot will give you a menu with all of the available compilers for the supplied language
 
 ## Questions?
-If you have any questions join the [support server](https://discord.gg/895cHgm) and ask there!
+If you have any questions join the [support server](https://discord.gg/ExraTaJ) and ask there!
