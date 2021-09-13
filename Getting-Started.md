@@ -1,4 +1,4 @@
-# Getting Started
+# Welcome
 **Hello new Compiler bot users!**
 
 Compiler bot supports lots of different things, so bear with this quick guide for a moment to quickly get you up to speed.
