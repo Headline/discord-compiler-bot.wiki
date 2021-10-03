@@ -1,4 +1,3 @@
-# Advanced Usage Guide
 Hi!
 
 This page will talk about some of the specifics of everything packed into the `;compile` command. It's quite a complicated command, and it trips up many. 
