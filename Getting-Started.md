@@ -54,7 +54,7 @@ Any language shown in the `;languages` list that *has an asterisks(\*)* can have
 If someone ever posts code that is ill-formatted you may quote the message containing the codeblock and type `;format`. See `;formats` for all options, but the default (clang-format's WebKit) should work fine for most situations.
 
 ## 4. Advanced Usage
-If you're interested in what more you can do with Compiler, check out the advanced usage guide!
+If you're interested in what more you can do with Compiler, check out the [advanced usage guide](https://github.com/Headline/discord-compiler-bot/wiki/Advanced-Usage)!
 
 ## 4. Support Server
 
